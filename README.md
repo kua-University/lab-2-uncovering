@@ -89,3 +89,47 @@ The command below was used to check the code:
 `npx eslint example.js`
 
 The final check passed without errors.
+
+## Agile Methodology
+
+### Project: E-Commerce Website
+
+#### User Stories
+1. As a new user, I want to create an account so that I can access the website.
+2. As a registered user, I want to log in so that I can access my personal account.
+3. As a customer, I want to view available products so that I can choose what to buy.
+4. As a customer, I want to search for products so that I can quickly find what I need.
+5. As a customer, I want to add products to my shopping cart so that I can purchase multiple items together.
+6. As a customer, I want to place an order and receive confirmation so that I know my purchase was successful.
+
+#### Sprint Planning
+Four user stories were prioritized for the first sprint: account creation, login, viewing products, and shopping cart. Each story was broken into smaller tasks, estimated using story points, and assigned to the individual completing the exercise.
+
+The Trello board was organized into Backlog, To Do, In Progress, and Done.
+
+#### Sprint Review
+The sprint planning activities were presented, including the prioritized user stories, task breakdowns, story point estimates, and Trello board. The website features were planned but not implemented during this mock sprint.
+
+#### Sprint Retrospective
+
+**What went well:**
+- User stories were clearly identified.
+- Tasks were divided into smaller activities.
+- Story points helped estimate the difficulty of each task.
+- Trello helped organize and track the work.
+
+**Challenges encountered:**
+- Understanding how to write user stories.
+- Deciding which features should be prioritized.
+- Estimating the effort required for each task.
+- Organizing tasks using the Trello board.
+
+**What could be improved:**
+- Improve time estimation.
+- Break complex tasks into smaller activities.
+- Plan the sprint more efficiently.
+
+**Action items for the next sprint:**
+- Review unfinished tasks.
+- Improve task prioritization.
+- Make more realistic time estimates.
