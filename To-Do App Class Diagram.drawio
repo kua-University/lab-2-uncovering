@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="gcHvhTmQDD8p68Qgjc1Q">
+    <mxGraphModel dx="767" dy="629" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kg2F89R-zonjPJxKmnAz-5" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="Task" vertex="1">
+          <mxGeometry height="229" width="280" x="150" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="kg2F89R-zonjPJxKmnAz-6" parent="kg2F89R-zonjPJxKmnAz-5" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;- id: int&lt;br/&gt;- description: string&lt;br/&gt;- isCompleted: boolean&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="100" width="280" y="29" as="geometry" />
+        </mxCell>
+        <mxCell id="kg2F89R-zonjPJxKmnAz-7" parent="kg2F89R-zonjPJxKmnAz-5" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ markComplete(): void&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="100" width="280" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="kg2F89R-zonjPJxKmnAz-8" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="User" vertex="1">
+          <mxGeometry height="229" width="280" x="442" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="kg2F89R-zonjPJxKmnAz-9" parent="kg2F89R-zonjPJxKmnAz-8" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;- id: int&lt;br/&gt;- name: string&lt;br/&gt;- email: string&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="100" width="280" y="29" as="geometry" />
+        </mxCell>
+        <mxCell id="kg2F89R-zonjPJxKmnAz-10" parent="kg2F89R-zonjPJxKmnAz-8" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ addTask(): void&lt;br/&gt;+ removeTask(): void&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="100" width="280" y="129" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
